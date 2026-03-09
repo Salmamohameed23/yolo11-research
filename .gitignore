@@ -1,0 +1,13 @@
+runs/
+wandb/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.idea/
+.vscode/
